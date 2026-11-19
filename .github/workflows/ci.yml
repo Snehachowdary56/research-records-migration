@@ -1,0 +1,36 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  test:
+    name: Lint, tests, migration on SQLite and PostgreSQL
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env: {POSTGRES_USER: records, POSTGRES_PASSWORD: records, POSTGRES_DB: research}
+        ports: ["5432:5432"]
+        options: --health-cmd "pg_isready -U records" --health-interval 3s --health-retries 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install -r requirements.txt
+      - run: ruff check .
+      - name: Tests (one per requirement)
+        run: pytest -v
+      - name: Migration run (SQLite)
+        run: python -m rmig
+      - name: Migration run (PostgreSQL)
+        run: python -m rmig --out output-pg
+        env:
+          DATABASE_URL: postgresql+psycopg://records:records@localhost:5432/research
+      - name: Check totals directly in PostgreSQL
+        run: |
+          PGPASSWORD=records psql -h localhost -U records -d research -c \
+            "SELECT faculty, COUNT(*) AS awards, SUM(amount_cad) AS total_cad FROM award GROUP BY faculty ORDER BY faculty;"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: migration-workbook-and-status-report
+          path: |
+            output/migration_workbook.xlsx
+            output/status_report.md
