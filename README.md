@@ -80,8 +80,8 @@ python -m rmig
 pytest
 ```
 
-Open `output\migration_workbook.xlsx` in Excel. To migrate into PostgreSQL instead of SQLite, set
-`DATABASE_URL` first, for example `set DATABASE_URL=postgresql+psycopg://user:password@localhost:5432/research`.
+Open `output\migration_workbook.xlsx` in Excel. To migrate into PostgreSQL instead of SQLite, run
+`pip install -r requirements-postgres.txt` and set `DATABASE_URL` first, for example `set DATABASE_URL=postgresql+psycopg://user:password@localhost:5432/research`.
 
 ## Tests
 
