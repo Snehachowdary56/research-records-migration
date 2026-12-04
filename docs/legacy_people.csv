@@ -1,0 +1,310 @@
+person_id,first_name,last_name,email,faculty
+P0001,Kavya,Nguyen,kavya.nguyen1@uwindsor.example,Arts & Humanities
+P0002,Ben,Tremblay,ben.tremblay2@uwindsor.example,Human Kinetics
+P0003,Liam,Wilson,liam.wilson3@uwindsor.example,Fac. of Science
+P0004,Ben,Tremblay,ben.tremblay4@uwindsor.example,FAHSS
+P0005,Chen,Okafor,chen.okafor5@uwindsor.example,science 
+P0006,Ben,Wilson,ben.wilson6@uwindsor.example,Fac. of Science
+P0007,Ben,Wilson,ben.wilson7@uwindsor.example,HK
+P0008,Ben,Okafor,ben.okafor8 at uwindsor.example,Fac. of Science
+P0009,Jonah,Khan,jonah.khan9@uwindsor.example,Eng.
+P0010,Divya,Wilson,divya.wilson10@uwindsor.example,BUSINESS
+P0011,Farid,Tremblay,farid.tremblay11@uwindsor.example,human kinetics
+P0012,Grace,Rossi,grace.rossi12@uwindsor.example,Science
+P0013,Ben,Wilson,ben.wilson13@uwindsor.example,Faculty of Engineering
+P0014,Noor,Rossi,noor.rossi14@uwindsor.example,Arts & Humanities
+P0015,Omar,Rossi,omar.rossi15@uwindsor.example,Business
+P0016,Farid,Haddad,farid.haddad16@uwindsor.example,Engineering
+P0017,Jonah,Patel,jonah.patel17@uwindsor.example,FAHSS
+P0018,Omar,Martin,omar.martin18@uwindsor.example,Human Kinetics
+P0019,Divya,Patel,divya.patel19@uwindsor.example,"Arts, Humanities and Social Sciences"
+P0020,Kavya,Nguyen,kavya.nguyen20@uwindsor.example,FAHSS
+P0021,Ben,Li,ben.li21@uwindsor.example,SCIENCE
+P0022,Kavya,Haddad,kavya.haddad22@uwindsor.example,BUSINESS
+P0023,Priya,Wilson,priya.wilson23@uwindsor.example,"Arts, Humanities and Social Sciences"
+P0024,Chen,Martin,chen.martin24@uwindsor.example,Arts & Humanities
+P0025,Chen,Singh,chen.singh25@uwindsor.example,Fac. of Nursing
+P0026,Omar,Martin,omar.martin26@uwindsor.example,Fac. of Nursing
+P0027,Liam,Singh,liam.singh27 at uwindsor.example,FAHSS
+P0028,Farid,Wilson,farid.wilson28@uwindsor.example,science 
+P0029,Ben,Okafor,ben.okafor29@uwindsor.example,Business
+P0030,Hiro,Khan,hiro.khan30@uwindsor.example,FAHSS
+P0031,Chen,Nguyen,chen.nguyen31@uwindsor.example,FAHSS
+P0032,Isla,Nguyen,isla.nguyen32@uwindsor.example,Arts & Humanities
+P0033,Isla,Haddad,isla.haddad33@uwindsor.example,FAHSS
+P0034,Maya,Okafor,maya.okafor34@uwindsor.example,Engineering
+P0035,Farid,Nguyen,farid.nguyen35@uwindsor.example,Eng.
+P0036,Hiro,Singh,hiro.singh36@uwindsor.example,Arts & Humanities
+P0037,Farid,Martin,farid.martin37@uwindsor.example,Business
+P0038,Elena,Khan,elena.khan38@uwindsor.example,HK
+P0039,Kavya,Nguyen,kavya.nguyen39@uwindsor.example,Nursing
+P0040,Omar,Li,omar.li40@uwindsor.example,HK
+P0041,Maya,Khan,maya.khan41@uwindsor.example,"Arts, Humanities and Social Sciences"
+P0042,Priya,Li,priya.li42@uwindsor.example,"Arts, Humanities and Social Sciences"
+P0043,Grace,Tremblay,grace.tremblay43@uwindsor.example,Faculty of Engineering
+P0044,Farid,Tremblay,farid.tremblay44@uwindsor.example,BUSINESS
+P0045,Ben,Tremblay,ben.tremblay45@uwindsor.example,Fac. of Science
+P0046,Divya,Rossi,divya.rossi46@uwindsor.example,Human Kinetics
+P0047,Chen,Okafor,chen.okafor47 at uwindsor.example,HK
+P0048,Elena,Li,elena.li48@uwindsor.example,Odette / Business
+P0049,Liam,Roy,liam.roy49@uwindsor.example,Science
+P0050,Priya,Roy,priya.roy50@uwindsor.example,FAHSS
+P0051,Jonah,Tremblay,jonah.tremblay51@uwindsor.example,Engineering
+P0052,Kavya,Haddad,kavya.haddad52@uwindsor.example,Odette / Business
+P0053,Farid,Patel,farid.patel53@uwindsor.example,Fac. of Science
+P0054,Liam,Nguyen,liam.nguyen54@uwindsor.example,Nursing
+P0055,Jonah,Li,jonah.li55@uwindsor.example,SCIENCE
+P0056,Liam,Nguyen,liam.nguyen56@uwindsor.example,Business
+P0057,Kavya,Li,kavya.li57@uwindsor.example,Eng.
+P0058,Grace,Okafor,grace.okafor58@uwindsor.example,Arts & Humanities
+P0059,Hiro,Okafor,hiro.okafor59 at uwindsor.example,HK
+P0060,Liam,Haddad,liam.haddad60@uwindsor.example,Science
+P0061,Isla,Roy,isla.roy61@uwindsor.example,Business
+P0062,Liam,Roy,liam.roy62@uwindsor.example,Fac. of Nursing
+P0063,Liam,Tremblay,liam.tremblay63@uwindsor.example,Engineering
+P0064,Hiro,Roy,hiro.roy64@uwindsor.example,Faculty of Engineering
+P0065,Grace,Roy,grace.roy65@uwindsor.example,human kinetics
+P0066,Amara,Roy,amara.roy66@uwindsor.example,Fac. of Nursing
+P0067,Chen,Li,chen.li67 at uwindsor.example,science 
+P0068,Grace,Roy,grace.roy68@uwindsor.example,Faculty of Engineering
+P0069,Kavya,Tremblay,kavya.tremblay69@uwindsor.example,Fac. of Nursing
+P0070,Omar,Khan,omar.khan70@uwindsor.example,Nursing
+P0071,Farid,Nguyen,farid.nguyen71@uwindsor.example,Engineering
+P0072,Elena,Wilson,elena.wilson72@uwindsor.example,Arts & Humanities
+P0073,Elena,Wilson,elena.wilson73 at uwindsor.example,HK
+P0074,Liam,Nguyen,liam.nguyen74@uwindsor.example,human kinetics
+P0075,Elena,Singh,elena.singh75@uwindsor.example,Science
+P0076,Elena,Khan,elena.khan76@uwindsor.example,Engineering
+P0077,Amara,Martin,amara.martin77@uwindsor.example,Faculty of Engineering
+P0078,Hiro,Wilson,hiro.wilson78@uwindsor.example,Odette / Business
+P0079,Noor,Nguyen,noor.nguyen79@uwindsor.example,SCIENCE
+P0080,Omar,Li,omar.li80@uwindsor.example,human kinetics
+P0081,Noor,Patel,noor.patel81 at uwindsor.example,Eng.
+P0082,Elena,Patel,elena.patel82@uwindsor.example,Human Kinetics
+P0083,Omar,Nguyen,omar.nguyen83@uwindsor.example,Human Kinetics
+P0084,Elena,Nguyen,elena.nguyen84 at uwindsor.example,Faculty of Engineering
+P0085,Divya,Patel,divya.patel85@uwindsor.example,SCIENCE
+P0086,Priya,Tremblay,priya.tremblay86@uwindsor.example,Human Kinetics
+P0087,Hiro,Okafor,hiro.okafor87@uwindsor.example,Business
+P0088,Divya,Patel,divya.patel88@uwindsor.example,Arts & Humanities
+P0089,Amara,Tremblay,amara.tremblay89@uwindsor.example,FAHSS
+P0090,Grace,Haddad,grace.haddad90@uwindsor.example,Odette / Business
+P0091,Priya,Patel,priya.patel91@uwindsor.example,Eng.
+P0092,Isla,Patel,isla.patel92@uwindsor.example,Faculty of Engineering
+P0093,Elena,Khan,elena.khan93@uwindsor.example,science 
+P0094,Omar,Rossi,omar.rossi94@uwindsor.example,Fac. of Science
+P0095,Noor,Tremblay,noor.tremblay95@uwindsor.example,Eng.
+P0096,Jonah,Tremblay,jonah.tremblay96@uwindsor.example,Eng.
+P0097,Liam,Nguyen,liam.nguyen97@uwindsor.example,Business
+P0098,Omar,Okafor,omar.okafor98@uwindsor.example,Nursing
+P0099,Maya,Roy,maya.roy99@uwindsor.example,Eng.
+P0100,Hiro,Nguyen,hiro.nguyen100@uwindsor.example,Fac. of Nursing
+P0101,Maya,Rossi,maya.rossi101@uwindsor.example,"Arts, Humanities and Social Sciences"
+P0102,Liam,Rossi,liam.rossi102@uwindsor.example,SCIENCE
+P0103,Amara,Rossi,amara.rossi103@uwindsor.example,HK
+P0104,Omar,Haddad,omar.haddad104@uwindsor.example,science 
+P0105,Kavya,Patel,kavya.patel105@uwindsor.example,HK
+P0106,Chen,Tremblay,chen.tremblay106@uwindsor.example,Engineering
+P0107,Chen,Martin,chen.martin107@uwindsor.example,Business
+P0108,Farid,Martin,farid.martin108@uwindsor.example,Faculty of Engineering
+P0109,Isla,Khan,isla.khan109@uwindsor.example,Eng.
+P0110,Priya,Haddad,priya.haddad110@uwindsor.example,Business
+P0111,Isla,Singh,isla.singh111@uwindsor.example,Nursing
+P0112,Noor,Tremblay,noor.tremblay112@uwindsor.example,Business
+P0113,Chen,Martin,chen.martin113@uwindsor.example,Fac. of Science
+P0114,Chen,Martin,chen.martin114@uwindsor.example,science 
+P0115,Amara,Rossi,amara.rossi115@uwindsor.example,HK
+P0116,Isla,Wilson,isla.wilson116@uwindsor.example,Engineering
+P0117,Hiro,Tremblay,hiro.tremblay117@uwindsor.example,Faculty of Engineering
+P0118,Ben,Nguyen,ben.nguyen118@uwindsor.example,Faculty of Engineering
+P0119,Jonah,Patel,jonah.patel119@uwindsor.example,Faculty of Engineering
+P0120,Omar,Patel,omar.patel120@uwindsor.example,Nursing
+P0121,Isla,Rossi,isla.rossi121@uwindsor.example,SCIENCE
+P0122,Ben,Singh,ben.singh122@uwindsor.example,Fac. of Science
+P0123,Priya,Okafor,priya.okafor123@uwindsor.example,"Arts, Humanities and Social Sciences"
+P0124,Noor,Li,noor.li124@uwindsor.example,Arts & Humanities
+P0125,Maya,Patel,maya.patel125@uwindsor.example,BUSINESS
+P0126,Grace,Okafor,grace.okafor126@uwindsor.example,Business
+P0127,Elena,Khan,elena.khan127@uwindsor.example,Business
+P0128,Elena,Singh,elena.singh128@uwindsor.example,SCIENCE
+P0129,Noor,Nguyen,noor.nguyen129@uwindsor.example,Science
+P0130,Maya,Patel,maya.patel130@uwindsor.example,Fac. of Nursing
+P0131,Hiro,Haddad,hiro.haddad131@uwindsor.example,Business
+P0132,Omar,Nguyen,omar.nguyen132@uwindsor.example,Faculty of Engineering
+P0133,Omar,Singh,omar.singh133@uwindsor.example,Odette / Business
+P0134,Kavya,Patel,kavya.patel134@uwindsor.example,Business
+P0135,Ben,Martin,ben.martin135@uwindsor.example,Faculty of Engineering
+P0136,Farid,Singh,farid.singh136@uwindsor.example,Odette / Business
+P0137,Chen,Roy,chen.roy137@uwindsor.example,BUSINESS
+P0138,Grace,Okafor,grace.okafor138@uwindsor.example,Human Kinetics
+P0139,Chen,Martin,chen.martin139@uwindsor.example,Fac. of Science
+P0140,Maya,Wilson,maya.wilson140@uwindsor.example,science 
+P0141,Amara,Martin,amara.martin141@uwindsor.example,BUSINESS
+P0142,Hiro,Tremblay,hiro.tremblay142@uwindsor.example,human kinetics
+P0143,Elena,Li,elena.li143@uwindsor.example,Fac. of Nursing
+P0144,Kavya,Haddad,kavya.haddad144@uwindsor.example,"Arts, Humanities and Social Sciences"
+P0145,Jonah,Haddad,jonah.haddad145@uwindsor.example,human kinetics
+P0146,Elena,Singh,elena.singh146@uwindsor.example,Fac. of Nursing
+P0147,Elena,Patel,elena.patel147@uwindsor.example,human kinetics
+P0148,Amara,Li,amara.li148@uwindsor.example,human kinetics
+P0149,Hiro,Tremblay,hiro.tremblay149@uwindsor.example,Science
+P0150,Elena,Li,elena.li150@uwindsor.example,Business
+P0151,Maya,Roy,maya.roy151@uwindsor.example,Human Kinetics
+P0152,Amara,Li,amara.li152@uwindsor.example,human kinetics
+P0153,Hiro,Roy,hiro.roy153@uwindsor.example,Business
+P0154,Omar,Tremblay,omar.tremblay154@uwindsor.example,Nursing
+P0155,Chen,Haddad,chen.haddad155@uwindsor.example,Fac. of Nursing
+P0156,Isla,Tremblay,isla.tremblay156@uwindsor.example,Business
+P0157,Grace,Okafor,grace.okafor157@uwindsor.example,Fac. of Nursing
+P0158,Priya,Khan,priya.khan158@uwindsor.example,science 
+P0159,Jonah,Singh,jonah.singh159@uwindsor.example,human kinetics
+P0160,Grace,Tremblay,grace.tremblay160@uwindsor.example,Human Kinetics
+P0161,Kavya,Martin,kavya.martin161@uwindsor.example,Fac. of Nursing
+P0162,Elena,Singh,elena.singh162@uwindsor.example,"Arts, Humanities and Social Sciences"
+P0163,Priya,Martin,priya.martin163@uwindsor.example,Nursing
+P0164,Grace,Li,grace.li164@uwindsor.example,FAHSS
+P0165,Jonah,Roy,jonah.roy165@uwindsor.example,FAHSS
+P0166,Divya,Patel,divya.patel166@uwindsor.example,Faculty of Engineering
+P0167,Chen,Roy,chen.roy167@uwindsor.example,SCIENCE
+P0168,Omar,Tremblay,omar.tremblay168@uwindsor.example,HK
+P0169,Isla,Khan,isla.khan169@uwindsor.example,Engineering
+P0170,Chen,Wilson,chen.wilson170@uwindsor.example,Fac. of Science
+P0171,Isla,Rossi,isla.rossi171@uwindsor.example,Eng.
+P0172,Isla,Tremblay,isla.tremblay172@uwindsor.example,Fac. of Nursing
+P0173,Hiro,Roy,hiro.roy173@uwindsor.example,FAHSS
+P0174,Amara,Nguyen,amara.nguyen174@uwindsor.example,science 
+P0175,Omar,Khan,omar.khan175@uwindsor.example,BUSINESS
+P0176,Elena,Khan,elena.khan176@uwindsor.example,Odette / Business
+P0177,Kavya,Tremblay,kavya.tremblay177@uwindsor.example,Business
+P0178,Kavya,Rossi,kavya.rossi178@uwindsor.example,"Arts, Humanities and Social Sciences"
+P0179,Grace,Haddad,grace.haddad179@uwindsor.example,SCIENCE
+P0180,Isla,Rossi,isla.rossi180@uwindsor.example,science 
+P0181,Maya,Wilson,maya.wilson181@uwindsor.example,SCIENCE
+P0182,Noor,Martin,noor.martin182@uwindsor.example,SCIENCE
+P0183,Divya,Singh,divya.singh183@uwindsor.example,Fac. of Nursing
+P0184,Elena,Okafor,elena.okafor184@uwindsor.example,Odette / Business
+P0185,Kavya,Okafor,kavya.okafor185@uwindsor.example,Odette / Business
+P0186,Amara,Li,amara.li186@uwindsor.example,Arts & Humanities
+P0187,Grace,Haddad,grace.haddad187 at uwindsor.example,Science
+P0188,Noor,Roy,noor.roy188@uwindsor.example,Human Kinetics
+P0189,Jonah,Roy,jonah.roy189@uwindsor.example,Fac. of Science
+P0190,Farid,Roy,farid.roy190@uwindsor.example,FAHSS
+P0191,Jonah,Martin,jonah.martin191@uwindsor.example,BUSINESS
+P0192,Isla,Khan,isla.khan192@uwindsor.example,Nursing
+P0193,Jonah,Roy,jonah.roy193@uwindsor.example,human kinetics
+P0194,Maya,Tremblay,maya.tremblay194@uwindsor.example,Eng.
+P0195,Farid,Tremblay,farid.tremblay195@uwindsor.example,Eng.
+P0196,Priya,Patel,priya.patel196@uwindsor.example,Faculty of Engineering
+P0197,Kavya,Roy,kavya.roy197@uwindsor.example,"Arts, Humanities and Social Sciences"
+P0198,Grace,Okafor,grace.okafor198@uwindsor.example,Fac. of Science
+P0199,Kavya,Patel,kavya.patel199@uwindsor.example,SCIENCE
+P0200,Hiro,Rossi,hiro.rossi200@uwindsor.example,BUSINESS
+P0201,Grace,Singh,grace.singh201@uwindsor.example,Fac. of Nursing
+P0202,Maya,Khan,maya.khan202@uwindsor.example,Nursing
+P0203,Maya,Martin,maya.martin203@uwindsor.example,Business
+P0204,Priya,Martin,priya.martin204@uwindsor.example,HK
+P0205,Elena,Li,elena.li205@uwindsor.example,human kinetics
+P0206,Grace,Tremblay,grace.tremblay206@uwindsor.example,Business
+P0207,Maya,Khan,maya.khan207@uwindsor.example,Fac. of Nursing
+P0208,Noor,Martin,noor.martin208 at uwindsor.example,Fac. of Science
+P0209,Ben,Khan,ben.khan209@uwindsor.example,Fac. of Nursing
+P0210,Priya,Singh,priya.singh210@uwindsor.example,science 
+P0211,Omar,Roy,omar.roy211@uwindsor.example,Engineering
+P0212,Hiro,Nguyen,hiro.nguyen212@uwindsor.example,Eng.
+P0213,Divya,Haddad,divya.haddad213@uwindsor.example,Fac. of Nursing
+P0214,Chen,Patel,chen.patel214@uwindsor.example,Science
+P0215,Elena,Okafor,elena.okafor215@uwindsor.example,Human Kinetics
+P0216,Jonah,Nguyen,jonah.nguyen216@uwindsor.example,Fac. of Nursing
+P0217,Noor,Haddad,noor.haddad217 at uwindsor.example,Science
+P0218,Chen,Martin,chen.martin218@uwindsor.example,human kinetics
+P0219,Grace,Khan,grace.khan219@uwindsor.example,Business
+P0220,Amara,Singh,amara.singh220@uwindsor.example,HK
+P0221,Omar,Martin,omar.martin221@uwindsor.example,BUSINESS
+P0222,Hiro,Roy,hiro.roy222@uwindsor.example,Human Kinetics
+P0223,Hiro,Singh,hiro.singh223@uwindsor.example,Arts & Humanities
+P0224,Jonah,Singh,jonah.singh224@uwindsor.example,Fac. of Science
+P0225,Priya,Li,priya.li225@uwindsor.example,Fac. of Nursing
+P0226,Chen,Martin,chen.martin226@uwindsor.example,Eng.
+P0227,Noor,Rossi,noor.rossi227@uwindsor.example,Faculty of Engineering
+P0228,Ben,Haddad,ben.haddad228@uwindsor.example,BUSINESS
+P0229,Noor,Rossi,noor.rossi229@uwindsor.example,Fac. of Nursing
+P0230,Grace,Singh,grace.singh230@uwindsor.example,BUSINESS
+P0231,Chen,Okafor,chen.okafor231@uwindsor.example,"Arts, Humanities and Social Sciences"
+P0232,Jonah,Okafor,jonah.okafor232@uwindsor.example,Faculty of Engineering
+P0233,Hiro,Martin,hiro.martin233@uwindsor.example,Business
+P0234,Priya,Wilson,priya.wilson234@uwindsor.example,Engineering
+P0235,Priya,Khan,priya.khan235@uwindsor.example,Nursing
+P0236,Elena,Khan,elena.khan236 at uwindsor.example,Fac. of Science
+P0237,Amara,Wilson,amara.wilson237@uwindsor.example,Faculty of Engineering
+P0238,Ben,Haddad,ben.haddad238@uwindsor.example,Fac. of Science
+P0239,Maya,Roy,maya.roy239@uwindsor.example,Fac. of Nursing
+P0240,Divya,Tremblay,divya.tremblay240@uwindsor.example,Faculty of Engineering
+P0241,Grace,Nguyen,grace.nguyen241@uwindsor.example,Fac. of Nursing
+P0242,Ben,Martin,ben.martin242@uwindsor.example,Fac. of Nursing
+P0243,Liam,Rossi,liam.rossi243@uwindsor.example,"Arts, Humanities and Social Sciences"
+P0244,Divya,Singh,divya.singh244@uwindsor.example,SCIENCE
+P0245,Chen,Rossi,chen.rossi245@uwindsor.example,"Arts, Humanities and Social Sciences"
+P0246,Grace,Khan,grace.khan246@uwindsor.example,Odette / Business
+P0247,Noor,Tremblay,noor.tremblay247@uwindsor.example,science 
+P0248,Grace,Rossi,grace.rossi248@uwindsor.example,HK
+P0249,Grace,Rossi,grace.rossi249@uwindsor.example,BUSINESS
+P0250,Priya,Singh,priya.singh250@uwindsor.example,Fac. of Nursing
+P0251,Hiro,Li,hiro.li251@uwindsor.example,"Arts, Humanities and Social Sciences"
+P0252,Maya,Singh,maya.singh252@uwindsor.example,"Arts, Humanities and Social Sciences"
+P0253,Ben,Martin,ben.martin253@uwindsor.example,Eng.
+P0254,Chen,Wilson,chen.wilson254@uwindsor.example,Odette / Business
+P0255,Isla,Rossi,isla.rossi255@uwindsor.example,Human Kinetics
+P0256,Isla,Haddad,isla.haddad256@uwindsor.example,Fac. of Nursing
+P0257,Isla,Martin,isla.martin257@uwindsor.example,Science
+P0258,Amara,Okafor,amara.okafor258@uwindsor.example,science 
+P0259,Omar,Khan,omar.khan259@uwindsor.example,Odette / Business
+P0260,Priya,Nguyen,priya.nguyen260@uwindsor.example,"Arts, Humanities and Social Sciences"
+P0261,Amara,Haddad,amara.haddad261@uwindsor.example,BUSINESS
+P0262,Elena,Wilson,elena.wilson262@uwindsor.example,Faculty of Engineering
+P0263,Kavya,Roy,kavya.roy263@uwindsor.example,BUSINESS
+P0264,Chen,Patel,chen.patel264@uwindsor.example,Faculty of Engineering
+P0265,Farid,Okafor,farid.okafor265@uwindsor.example,"Arts, Humanities and Social Sciences"
+P0266,Ben,Roy,ben.roy266@uwindsor.example,human kinetics
+P0267,Kavya,Nguyen,kavya.nguyen267@uwindsor.example,"Arts, Humanities and Social Sciences"
+P0268,Chen,Martin,chen.martin268@uwindsor.example,Human Kinetics
+P0269,Grace,Tremblay,grace.tremblay269@uwindsor.example,FAHSS
+P0270,Omar,Nguyen,omar.nguyen270@uwindsor.example,Engineering
+P0271,Noor,Roy,noor.roy271@uwindsor.example,human kinetics
+P0272,Hiro,Haddad,hiro.haddad272@uwindsor.example,human kinetics
+P0273,Divya,Martin,divya.martin273@uwindsor.example,Odette / Business
+P0274,Isla,Rossi,isla.rossi274@uwindsor.example,BUSINESS
+P0275,Isla,Okafor,isla.okafor275@uwindsor.example,"Arts, Humanities and Social Sciences"
+P0276,Farid,Okafor,farid.okafor276@uwindsor.example,Engineering
+P0277,Jonah,Wilson,jonah.wilson277@uwindsor.example,Faculty of Engineering
+P0278,Chen,Khan,chen.khan278@uwindsor.example,Business
+P0279,Hiro,Li,hiro.li279@uwindsor.example,science 
+P0280,Ben,Tremblay,ben.tremblay280@uwindsor.example,science 
+P0281,Hiro,Roy,hiro.roy281@uwindsor.example,Business
+P0282,Jonah,Okafor,jonah.okafor282@uwindsor.example,Science
+P0283,Grace,Wilson,grace.wilson283 at uwindsor.example,Human Kinetics
+P0284,Chen,Rossi,chen.rossi284@uwindsor.example,Human Kinetics
+P0285,Omar,Wilson,omar.wilson285@uwindsor.example,BUSINESS
+P0286,Amara,Tremblay,amara.tremblay286@uwindsor.example,Fac. of Nursing
+P0287,Grace,Singh,grace.singh287@uwindsor.example,Odette / Business
+P0288,Elena,Singh,elena.singh288@uwindsor.example,Faculty of Engineering
+P0289,Ben,Wilson,ben.wilson289@uwindsor.example,Nursing
+P0290,Amara,Rossi,amara.rossi290@uwindsor.example,Arts & Humanities
+P0291,Liam,Nguyen,liam.nguyen291@uwindsor.example,HK
+P0292,Chen,Okafor,chen.okafor292@uwindsor.example,science 
+P0293,Priya,Tremblay,priya.tremblay293@uwindsor.example,"Arts, Humanities and Social Sciences"
+P0294,Maya,Li,maya.li294@uwindsor.example,Human Kinetics
+P0295,Chen,Li,chen.li295@uwindsor.example,Faculty of Engineering
+P0296,Isla,Khan,isla.khan296 at uwindsor.example,BUSINESS
+P0297,Jonah,Khan,jonah.khan297@uwindsor.example,SCIENCE
+P0298,Liam,Khan,liam.khan298@uwindsor.example,"Arts, Humanities and Social Sciences"
+P0299,Liam,Li,liam.li299@uwindsor.example,Faculty of Engineering
+P0300,Maya,Okafor,maya.okafor300@uwindsor.example,science 
+P0301,PRIYA,Martin,  PRIYA.MARTIN204@UWINDSOR.EXAMPLE,HK
+P0302,DIVYA,Rossi,  DIVYA.ROSSI46@UWINDSOR.EXAMPLE,Human Kinetics
+P0303,MAYA,Li,  MAYA.LI294@UWINDSOR.EXAMPLE,Human Kinetics
+P0304,FARID,Roy,  FARID.ROY190@UWINDSOR.EXAMPLE,FAHSS
+P0305,OMAR,Khan,  OMAR.KHAN259@UWINDSOR.EXAMPLE,Odette / Business
+P0306,DIVYA,Patel,  DIVYA.PATEL88@UWINDSOR.EXAMPLE,Arts & Humanities
+P0307,ELENA,Singh,  ELENA.SINGH75@UWINDSOR.EXAMPLE,Science
+P0308,GRACE,Haddad,  GRACE.HADDAD179@UWINDSOR.EXAMPLE,SCIENCE
+P0309,ELENA,Singh,  ELENA.SINGH146@UWINDSOR.EXAMPLE,Fac. of Nursing

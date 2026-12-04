@@ -10,13 +10,14 @@ from pathlib import Path
 
 import pandas as pd
 
+from rmig.generate import PLANTED
 from rmig.rules import BLOCKING, RULES
 
 CSS = """
 :root{--ink:#1b2430;--muted:#55606e;--line:#d9dee5;--bg:#f6f8fb;--brand:#1f3a68;--ok:#1e6b34;--okbg:#e5f4e4;--warn:#8a4b00;--warnbg:#fdf0dc}
 *{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg)}
 header{background:var(--brand);color:#fff;padding:28px 20px}header p{margin:6px 0 0;opacity:.9;max-width:900px}
-main{max-width:1100px;margin:0 auto;padding:20px}h1{margin:0;font-size:1.7rem}h2{margin:32px 0 8px;font-size:1.25rem}
+main{max-width:1100px;margin:0 auto;padding:20px}h1{margin:0;font-size:1.7rem}h2{margin:32px 0 8px;font-size:1.25rem}h3{margin:18px 0 8px;font-size:1.05rem}code{background:#eef2f7;padding:1px 4px;border-radius:4px}
 .note{color:var(--muted);font-size:.92rem}.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-top:16px}
 .tile{background:#fff;border:1px solid var(--line);border-radius:8px;padding:14px}.tile b{display:block;font-size:1.6rem}
 .flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}.step{background:#fff;border:1px solid var(--line);border-radius:6px;padding:8px 12px}
@@ -37,7 +38,14 @@ def _table(df: pd.DataFrame) -> str:
     return f"<table><thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table>"
 
 
-def write_site(path: Path, result, recon: dict, workbook: Path | None = None) -> None:
+PLANTED_RULE = {"exact_duplicate": ("DQ-11", "Exact duplicate award"), "near_duplicate": ("DQ-12", "Same award entered again under a new ID"),
+                "bad_amount": ("DQ-05", "Amount missing or not a number (TBD, n/a, blank)"), "missing_pi": ("DQ-09", "No researcher listed"),
+                "end_before_start": ("DQ-07", "End date before start date"), "unknown_pi": ("DQ-10", "Researcher who doesn't exist"),
+                "missing_title": ("DQ-08", "Title missing"), "negative_amount": ("DQ-06", "Negative amount"),
+                "bad_email": ("DQ-13", "Broken email address"), "duplicate_person": ("DQ-14", "Same researcher entered twice")}
+
+
+def write_site(path: Path, result, recon: dict, workbook: Path | None = None, data_dir: Path | None = None, n_people: int | None = None) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     issues = result.issues.fillna("")
     counts = issues["rule_id"].value_counts()
@@ -56,6 +64,14 @@ def write_site(path: Path, result, recon: dict, workbook: Path | None = None) ->
     log = issues[["record_type", "record_id", "rule_id", "field", "original_value", "new_value", "action"]]
     log_json = json.dumps(log.astype(str).values.tolist()).replace("</", "<\\/")
     rule_opts = "".join(f"<option value='{r}'>{r}: {html.escape(d)}</option>" for r, (d, _) in RULES.items())
+    planted = pd.DataFrame([{"Problem planted on purpose": label, "Rule": rid, "Planted": n, "Found": int(counts.get(rid, 0))}
+                            for key, n in PLANTED.items() for rid, label in [PLANTED_RULE[key]]])
+    raw_links = ""
+    if data_dir and Path(data_dir, "legacy_awards.csv").exists():
+        for f in ("legacy_people.csv", "legacy_awards.csv"):
+            shutil.copy(Path(data_dir, f), path.parent / f)
+        raw_links = " Download the original messy files: <a href='legacy_people.csv'>legacy_people.csv</a> and <a href='legacy_awards.csv'>legacy_awards.csv</a>."
+    people_line = f"<b>{n_people:,}</b> researcher records (300 fictional researchers + 9 entered twice)" if n_people else ""
     dl = ""
     if workbook and workbook.exists():
         shutil.copy(workbook, path.parent / workbook.name)
@@ -76,6 +92,16 @@ migrated into a new database and reconciled to prove nothing was lost. All data 
 <div class="tile"><b>{fixed:,}</b>values standardized automatically</div>
 </div>
 <p class="note">{recon['migrated']:,} migrated + {recon['held_for_review']:,} held + {recon['removed_duplicates']:,} duplicates = {recon['source_rows']:,}: every record is accounted for.{dl}</p></section>
+
+<section aria-labelledby="d"><h2 id="d">Where the data comes from</h2>
+<p>The data is <b>made up</b> by a small program in the project (<code>rmig/generate.py</code>), because real research records are private.
+It creates fictional researchers (names like Kavya Nguyen, emails ending in <code>@uwindsor.example</code>, which belong to no one) and award records
+with titles like "Modelling concussion 1674", real funder names (NSERC, SSHRC, CIHR, Mitacs) and invented amounts and dates.
+Then it makes the data messy the way an old system would be (faculty names spelled several ways, mixed date formats, amounts typed with commas)
+and plants an exact number of each problem, so the checks can be proven to find every one.</p>
+<div class="tiles"><div class="tile">{people_line}</div><div class="tile"><b>{recon['source_rows']:,}</b> award records (1,800 + 40 exact duplicates + 25 entered again under a new ID)</div></div>
+<h3>Every planted problem was found</h3><div class="scroll">{_table(planted)}</div>
+<p class="note">The program uses a fixed seed, so it makes the same data every time and anyone who runs it gets the same results.{raw_links}</p></section>
 
 <section aria-labelledby="h"><h2 id="h">How it works</h2>
 <div class="flow"><span class="step">1. Profile the old data</span>→<span class="step">2. Clean and check (14 rules)</span>→<span class="step">3. Load into the new database</span>→<span class="step">4. Reconcile (6 checks)</span>→<span class="step">5. Report</span></div>

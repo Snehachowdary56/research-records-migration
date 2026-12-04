@@ -34,7 +34,7 @@ def main() -> int:
     write_workbook(out / "migration_workbook.xlsx", result, recon, profiles)
     write_status(out / "status_report.md", result, recon)
     result.issues.to_csv(out / "issue_log.csv", index=False)
-    write_site(Path(a.site) / "index.html", result, recon, out / "migration_workbook.xlsx")
+    write_site(Path(a.site) / "index.html", result, recon, out / "migration_workbook.xlsx", Path(a.data), len(people))
     print(f"{recon['source_rows']} records: {recon['migrated']} migrated, {recon['held_for_review']} held for review, "
           f"{recon['removed_duplicates']} duplicates removed; reconciliation {'PASSED' if recon['passed'] else 'FAILED'}")
     for check, ok in recon["checks"].items():

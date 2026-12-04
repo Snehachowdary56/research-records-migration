@@ -3,7 +3,7 @@
 :root{--ink:#1b2430;--muted:#55606e;--line:#d9dee5;--bg:#f6f8fb;--brand:#1f3a68;--ok:#1e6b34;--okbg:#e5f4e4;--warn:#8a4b00;--warnbg:#fdf0dc}
 *{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg)}
 header{background:var(--brand);color:#fff;padding:28px 20px}header p{margin:6px 0 0;opacity:.9;max-width:900px}
-main{max-width:1100px;margin:0 auto;padding:20px}h1{margin:0;font-size:1.7rem}h2{margin:32px 0 8px;font-size:1.25rem}
+main{max-width:1100px;margin:0 auto;padding:20px}h1{margin:0;font-size:1.7rem}h2{margin:32px 0 8px;font-size:1.25rem}h3{margin:18px 0 8px;font-size:1.05rem}code{background:#eef2f7;padding:1px 4px;border-radius:4px}
 .note{color:var(--muted);font-size:.92rem}.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-top:16px}
 .tile{background:#fff;border:1px solid var(--line);border-radius:8px;padding:14px}.tile b{display:block;font-size:1.6rem}
 .flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}.step{background:#fff;border:1px solid var(--line);border-radius:6px;padding:8px 12px}
@@ -29,6 +29,16 @@ migrated into a new database and reconciled to prove nothing was lost. All data 
 <div class="tile"><b>3,663</b>values standardized automatically</div>
 </div>
 <p class="note">1,717 migrated + 108 held + 40 duplicates = 1,865: every record is accounted for. Download the full Excel workbook: <a href='migration_workbook.xlsx'>migration_workbook.xlsx</a>.</p></section>
+
+<section aria-labelledby="d"><h2 id="d">Where the data comes from</h2>
+<p>The data is <b>made up</b> by a small program in the project (<code>rmig/generate.py</code>), because real research records are private.
+It creates fictional researchers (names like Kavya Nguyen, emails ending in <code>@uwindsor.example</code>, which belong to no one) and award records
+with titles like "Modelling concussion 1674", real funder names (NSERC, SSHRC, CIHR, Mitacs) and invented amounts and dates.
+Then it makes the data messy the way an old system would be (faculty names spelled several ways, mixed date formats, amounts typed with commas)
+and plants an exact number of each problem, so the checks can be proven to find every one.</p>
+<div class="tiles"><div class="tile"><b>309</b> researcher records (300 fictional researchers + 9 entered twice)</div><div class="tile"><b>1,865</b> award records (1,800 + 40 exact duplicates + 25 entered again under a new ID)</div></div>
+<h3>Every planted problem was found</h3><div class="scroll"><table><thead><tr><th scope='col'>Problem planted on purpose</th><th scope='col'>Rule</th><th scope='col'>Planted</th><th scope='col'>Found</th></tr></thead><tbody><tr><td>Exact duplicate award</td><td>DQ-11</td><td>40</td><td>40</td></tr><tr><td>Same award entered again under a new ID</td><td>DQ-12</td><td>25</td><td>25</td></tr><tr><td>No researcher listed</td><td>DQ-09</td><td>18</td><td>18</td></tr><tr><td>Researcher who doesn&#x27;t exist</td><td>DQ-10</td><td>12</td><td>12</td></tr><tr><td>End date before start date</td><td>DQ-07</td><td>15</td><td>15</td></tr><tr><td>Amount missing or not a number (TBD, n/a, blank)</td><td>DQ-05</td><td>20</td><td>20</td></tr><tr><td>Negative amount</td><td>DQ-06</td><td>8</td><td>8</td></tr><tr><td>Title missing</td><td>DQ-08</td><td>10</td><td>10</td></tr><tr><td>Broken email address</td><td>DQ-13</td><td>14</td><td>14</td></tr><tr><td>Same researcher entered twice</td><td>DQ-14</td><td>9</td><td>9</td></tr></tbody></table></div>
+<p class="note">The program uses a fixed seed, so it makes the same data every time and anyone who runs it gets the same results. Download the original messy files: <a href='legacy_people.csv'>legacy_people.csv</a> and <a href='legacy_awards.csv'>legacy_awards.csv</a>.</p></section>
 
 <section aria-labelledby="h"><h2 id="h">How it works</h2>
 <div class="flow"><span class="step">1. Profile the old data</span>→<span class="step">2. Clean and check (14 rules)</span>→<span class="step">3. Load into the new database</span>→<span class="step">4. Reconcile (6 checks)</span>→<span class="step">5. Report</span></div>
