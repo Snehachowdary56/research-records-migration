@@ -133,7 +133,7 @@ def write_status(path, result, recon) -> None:
         "## Needs attention",
     ]
     held = result.awards_review["open_issues"].str.split(", ").explode().value_counts()
-    lines += [f"- {n} records: {RULES[r][0][0].lower() + RULES[r][0][1:]} ({r})" for r, n in held.items()]
+    lines += [f"- {n} records: {(RULES[r][0] if RULES[r][0][:2].isupper() else RULES[r][0][0].lower() + RULES[r][0][1:])} ({r})" for r, n in held.items()]
     lines += ["", "## Top risks"] + [f"- **{r[0]}** {r[1]} (impact {r[3]}): {r[4]}" for r in plan.RISKS if r[3] == "High"]
     lines += ["", "## Next steps"] + [f"- {t[1]} ({t[2]}, by {t[4]:%b %d})" for t in plan.TASKS if t[5] != "Done"][:3]
     open(path, "w").write("\n".join(lines) + "\n")

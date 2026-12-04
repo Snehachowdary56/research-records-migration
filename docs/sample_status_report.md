@@ -12,7 +12,7 @@
 - 20 records: amount missing or not a number (DQ-05)
 - 18 records: principal investigator (PI) is missing (DQ-09)
 - 15 records: end date is before start date (DQ-07)
-- 12 records: pI is not in the people list (DQ-10)
+- 12 records: PI is not in the people list (DQ-10)
 - 10 records: title is missing (DQ-08)
 - 8 records: amount is negative (DQ-06)
 
