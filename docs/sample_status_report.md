@@ -1,6 +1,6 @@
 # Status report: research records migration
 
-**Overall:** On track · 6 of 10 tasks done
+**Overall:** On track · 6 of 10 tasks done (example plan for a 4-month term: 'done' = steps this program already performs)
 
 ## Results this run
 - 1,865 legacy award records: 1,717 migrated, 108 held for review, 40 exact duplicates removed

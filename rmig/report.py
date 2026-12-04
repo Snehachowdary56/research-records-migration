@@ -53,6 +53,8 @@ def _gantt(wb):
         ws.cell(1, 7 + k).alignment = Alignment(text_rotation=90)
     ws.freeze_panes = "G2"
     ws.cell(ws.max_row + 2, 2, "Green = done, blue = in progress, grey = not started")
+    ws.cell(ws.max_row + 1, 2, "Example plan for a 4-month term (Jan to Apr 2027). 'Done' marks the steps this program already performs "
+                               "(profile, rules, cleaning, loading, reconciliation); the rest need real people (records team, staff testers, project lead).")
 
 
 def write_workbook(path, result, recon, profiles: pd.DataFrame) -> None:
@@ -121,7 +123,7 @@ def write_status(path, result, recon) -> None:
     lines = [
         "# Status report: research records migration",
         "",
-        f"**Overall:** {'On track' if recon['passed'] else 'At risk'} · {done} of {len(plan.TASKS)} tasks done",
+        f"**Overall:** {'On track' if recon['passed'] else 'At risk'} · {done} of {len(plan.TASKS)} tasks done (example plan for a 4-month term: 'done' = steps this program already performs)",
         "",
         "## Results this run",
         f"- {recon['source_rows']:,} legacy award records: {recon['migrated']:,} migrated, {recon['held_for_review']} held for review, "
