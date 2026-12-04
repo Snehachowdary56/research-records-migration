@@ -136,3 +136,13 @@ def test_reports_are_written(run, tmp_path):
         assert sheet in wb.sheetnames
     assert wb["Needs Review"].max_row == len(result.awards_review) + 1
     assert "all checks passed" in (tmp_path / "s.md").read_text()
+
+
+def test_results_website_is_written(run, tmp_path):
+    from rmig.site import write_site
+    _, _, result, _, recon = run
+    write_site(tmp_path / "index.html", result, recon)
+    page = (tmp_path / "index.html").read_text(encoding="utf-8")
+    assert f"{recon['migrated']:,}" in page and "Reconciliation" in page
+    assert page.count("<span class='pass'>Pass</span>") == len(recon["checks"])
+    assert "Held for review (108 records)" in page

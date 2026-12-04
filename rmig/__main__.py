@@ -11,6 +11,7 @@ from rmig.load import load
 from rmig.profile import profile
 from rmig.reconcile import reconcile
 from rmig.report import write_status, write_workbook
+from rmig.site import write_site
 
 
 def main() -> int:
@@ -18,6 +19,7 @@ def main() -> int:
     p.add_argument("--data", default="data")
     p.add_argument("--out", default="output")
     p.add_argument("--db", default=os.getenv("DATABASE_URL"))
+    p.add_argument("--site", default="docs", help="folder for the results website (GitHub Pages)")
     a = p.parse_args()
     out = Path(a.out)
     out.mkdir(exist_ok=True)
@@ -32,6 +34,7 @@ def main() -> int:
     write_workbook(out / "migration_workbook.xlsx", result, recon, profiles)
     write_status(out / "status_report.md", result, recon)
     result.issues.to_csv(out / "issue_log.csv", index=False)
+    write_site(Path(a.site) / "index.html", result, recon, out / "migration_workbook.xlsx")
     print(f"{recon['source_rows']} records: {recon['migrated']} migrated, {recon['held_for_review']} held for review, "
           f"{recon['removed_duplicates']} duplicates removed; reconciliation {'PASSED' if recon['passed'] else 'FAILED'}")
     for check, ok in recon["checks"].items():

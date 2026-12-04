@@ -12,6 +12,8 @@ nothing was lost or changed. It comes with the project management side of a migr
 > The project plan is an example: steps this repo performs are marked Done, and roles such as
 > "Records team" and "Vendor" are placeholders.
 
+**Live results page:** https://snehachowdary56.github.io/research-records-migration/ (totals, reconciliation, the 14 rules, records held for review and a searchable issue log).
+
 ## Results
 
 | | |
@@ -47,6 +49,9 @@ flowchart LR
 5. **Report**: an Excel workbook and a status report.
 
 ## Outputs
+
+`docs/index.html`: the live results page above (GitHub Pages), rebuilt on every run.
+
 
 `output/migration_workbook.xlsx`:
 
@@ -85,7 +90,7 @@ Open `output\migration_workbook.xlsx` in Excel. To migrate into PostgreSQL inste
 
 ## Tests
 
-15 automated tests, one or more per requirement (see the Requirements Traceability sheet). They also check that
+16 automated tests, one or more per requirement (see the Requirements Traceability sheet). They also check that
 reconciliation **catches** a lost record, and that the database **refuses** bad records on its own.
 CI runs the tests and the full migration on SQLite and PostgreSQL on every push.
 
